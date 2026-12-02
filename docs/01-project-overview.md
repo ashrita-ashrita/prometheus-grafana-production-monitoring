@@ -1,5 +1,4 @@
 # Project Overview
-
 ## Introduction
 
 This project documents a centralized infrastructure monitoring solution implemented using Prometheus, Grafana, Node Exporter, Alertmanager and Nginx.
